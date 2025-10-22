@@ -61,7 +61,7 @@ Before you can generate your financial reports, you would need to ensure the acc
 If your account is not balance, you are unable to generate your financial report
 
 
-### 7. Generating Financial Reports to PDF
+## 7. Generating Financial Reports to PDF
 
 1.  Click the **"Export PDF"** button
 2.  Your financial report would be exported into your download folder.
