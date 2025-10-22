@@ -20,25 +20,38 @@ Navigate to the setting tab, you can change the company name and date appear in 
 * **Company Name:** This will appear as the title on your PDF reports.
 * **Date:** This date is crucial (e.g., "31 Disember 2025"). The reports will be generated "for the year ended" or "as at" this date.
 
-## 2. Entering Imbangan Duga
+## 2. APUR Accounts
+
+1.  Navigate to "APUR" tab.
+2.  All account needed is preset, you would only need to edit the balance of the account.
+3.  Leave '0.00' for any account that is not used.
+
+
+## 3. Adding Other Accounts
 
 This is the main data entry step.
 
-1.  Navigate to the either "APUR", "Belanja", "Hasil", "Aset Semasa", "Aset Bukan Semasa", "Liabiliti Semasa", "Liabiliti Bukan Semasa", and "Ekuiti Pemilik" tab.
-2.  You will preset account for "APUR", and "Ekuiti Pemilik" tabs, while you can add your own accounts with the add button on the bottom right of your tabs.
-3.  Enter the name and the balance of your accounts into their respective tab.
-4.  For "Aset Bukan Semasa", you will need to enter two values, which is "Kos" and "Susut nilai terkumpul".
-5.  Ensure your account is balance before proceeding to the next step.
+1.  Navigate to the either "Belanja", "Hasil", "Aset Semasa", "Liabiliti Semasa", "Liabiliti Bukan Semasa", and "Ekuiti Pemilik" tabs.
+2.  You will preset account for "Ekuiti Pemilik" tabs, while you can add your own accounts with the add button on the bottom right of your app for other tabs.
+3.  Enter the name and the balance of your accounts into their respective block.
 
 
-## 3. Adding Adjustments (Pelarasan)
+## 4. Adding Aset Bukan Semasa
+
+1.  Navigate to the "Aset Bukan Semasa" tab.
+2.  Add your own accounts with the add button on the bottom right of the tab.
+3.  Enter the name, the cost (kos) and depreciated value (susut nilai terkumpul) into their respective block.
+
+
+## 5. Adding Adjustments (Pelarasan)
 
 This is the most important step for ensuring your accounts are accurate.
 
 1. Our app doesn't provide auto pelarasan, user would need to manually add and edit the account one by one
 2. After each adjustments (Pelarasan), the account should still be balance.
 
-## 4. Check Account Balance in Status Bar
+
+## 6. Check Balance in Status Bar
 
 Before you can generate your financial reports, you would need to ensure the account is balance.
 
@@ -47,7 +60,8 @@ Before you can generate your financial reports, you would need to ensure the acc
 
 If your account is not balance, you are unable to generate your financial report
 
-### 5, Generating Financial Reports to PDF
+
+### 7. Generating Financial Reports to PDF
 
 1.  Click the **"Export PDF"** button
 2.  Your financial report would be exported into your download folder.
