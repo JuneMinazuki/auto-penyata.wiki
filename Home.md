@@ -1,6 +1,6 @@
 # Welcome to the 'auto-penyata' Wiki!
 
-**'auto-penyata'** is a simple desktop application designed to help prinsip perakauanan students generate key financial statements.
+**'auto-penyata'** is a simple desktop application designed to help Prinsip Perakaunan students generate key financial statements.
 
 The application allows you to input a trial balance (Imbangan Duga) and any necessary adjustments (Pelarasan) to automatically produce:
 
