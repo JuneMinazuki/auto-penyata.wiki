@@ -4,14 +4,12 @@ We welcome contributions to help improve this application! Whether you're fixing
 
 ## How to Contribute
 
-1.  **Fork** the repository.
-2.  Create a new branch for your feature or bugfix:
-    `git checkout -b feature/my-new-feature`
-3.  Make your changes and **commit** them with clear messages.
-4.  **Push** your branch to your fork:
-    `git push origin feature/my-new-feature`
-5.  Open a **Pull Request** from your branch to the `main` branch of this repository.
-6.  Describe your changes clearly in the Pull Request.
+1.  **Fork** the Project
+2.  Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
+3.  Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
+4.  Push to the Branch (`git push origin feature/AmazingFeature`)
+5.  Open a **Pull Request** from your branch to the `main` branch of this project
+6.  Describe your changes clearly in the Pull Request
 
 ## Building from Source
 
